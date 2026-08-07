@@ -53,10 +53,10 @@
 
 ### GitHub Analytics:
 
-<p align="center">
+<!-- <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=zeru28112001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=58a6ff&icon_color=58a6ff" alt="GitHub Stats" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeru28112001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=zeru28112001&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
