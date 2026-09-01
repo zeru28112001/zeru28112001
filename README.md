@@ -7,7 +7,7 @@
 - 🔭 I’m currently working on **Full-Stack Web Applications**
 - 🌱 I’m currently learning **NestJS & Advanced System Design**
 - 👯 I’m looking to collaborate on **Web & Freelance Projects**
-- 💼 I’ve worked at **MyTogether Official** (Food Delivery System) & **Shwe Monywa Net** (WiFi Management System)
+- 💼 I’ve worked on **Htoo Delivery Services** (Logistics & Delivery Platform), **MyTogether Official** (Food Delivery System) & **Shwe Monywa Net** (WiFi Management System)
 - ⚡ Fun fact: **If I'm not coding, I'm probably designing or exploring new tech!**
 - 💬 Pronouns: **He/Him**
 - 📍 Based in **Mandalay, Myanmar**
@@ -46,6 +46,7 @@
 
 ### Featured Work & Experience:
 
+- 📦 **Htoo Delivery Services** — Full-stack logistics management platform (TanStack Start, Supabase, Driver PWA & Telegram real-time alert system)
 - 🍔 **MyTogether Official** — Food Delivery System (Full-Stack Developer)
 - 🏢 **Shwe Monywa Net** — WiFi management system (Laravel) with payment & admin panels
 - 🚚 **Logistics Management** — Inventory tracking, shipments & reporting
