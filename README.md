@@ -17,13 +17,13 @@
 
   I'm a **Full Stack Developer** with **3 years of professional experience** building and deploying production web apps with React, Next.js, NestJS/Express and Laravel. I'm comfortable in team environments, having worked alongside senior engineers on backend APIs and role-based dashboards, and equally able to deliver end-to-end systems independently.
 
-  - 🔭 Currently building scalable, full-stack web applications
-  - 🌱 Learning advanced system design and backend architecture
-  - 🤝 Open to remote work and collaborative projects
-  - 🧠 Self-taught web developer since 2020
+  - Currently building scalable, full-stack web applications
+  - Learning advanced system design and backend architecture
+  - Open to remote work and collaborative projects
+  - Self-taught web developer since 2020
 </p>
 
-### 📫 Connect with me
+### Connect with me
 
 | | |
 | :--- | :--- |
@@ -33,7 +33,7 @@
 | **GitHub** | [zeru28112001](https://github.com/zeru28112001) |
 | **LinkedIn** | [wai-yan-ko-ko-66a739284](https://www.linkedin.com/in/wai-yan-ko-ko-66a739284) |
 
-### 🛠️ Technical Skills
+###  Technical Skills
 
 | Area | Main Stack |
 | :--- | :--- |
@@ -43,7 +43,7 @@
 | **UI/UX Design** | Figma, responsive interfaces, component-based UI |
 
 
-### 💼 Work Experience
+### Work Experience
 
 - **Freelance Full Stack Developer** *(Remote · 2024 – Present)*
   - **Htoo Delivery Service** *(Aug – Sep 2026)* — Solely designed and built a delivery management system with 2-way Telegram automation, a mobile PWA for driver tracking, digital voucher generation and an admin dashboard.
@@ -59,12 +59,12 @@
 - **Frontend Developer** — **Philo POS** *(Part-time · 2026)*
   - Built the Burmese marketing site for a cloud POS platform: landing, features, pricing, products, download, contact and support pages with SEO metadata and Open Graph. [Live](https://philo.asia)
 
-### 🎓 Education
+### Education
 
 - **Diploma in Computing, Level 4 & 5** — BTEC / Pearson, NCC
 - **BSc Physics** — Mandalar University
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=zeru28112001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=58a6ff&icon_color=58a6ff" alt="GitHub stats" />
