@@ -35,13 +35,13 @@
 
 ### Technical Skills
 
-| Backend | Frontend |
-| :--- | :--- |
-| Node.js, NestJS, Express.js, PHP, Laravel, REST API design | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap |
+**Backend:** Node.js, NestJS, Express.js, PHP, Laravel, REST API design
 
-| Database | UI/UX Design |
-| :--- | :--- |
-| MySQL, PostgreSQL, MongoDB, Prisma, Supabase | Figma, responsive interfaces, component-based UI |
+**Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap
+
+**Database:** MySQL, PostgreSQL, MongoDB, Prisma, Supabase
+
+**UI/UX Design:** Figma, responsive interfaces, component-based UI
 
 
 ### Work Experience
