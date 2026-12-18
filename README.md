@@ -26,6 +26,7 @@
 ### Connect with me
 
 | | |
+| :--- | :--- |
 | **Portfolio** | [waiyankoko.com](https://waiyankoko.com) |
 | **Email** | [zeru28112001@gmail.com](mailto:zeru28112001@gmail.com) |
 | **Phone** | [+95 9 681 652 929](tel:+959681652929) |
