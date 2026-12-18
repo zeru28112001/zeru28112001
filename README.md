@@ -25,32 +25,23 @@
 
 ### 📫 Connect with me
 
-<p align="center">
-  <a href="https://waiyankoko.com">🌐 Portfolio</a> ·
-  <a href="mailto:zeru28112001@gmail.com">📫 Email</a> ·
-  <a href="tel:+959681652929">📞 +95 9 681 652 929</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/zeru28112001" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="28" width="36" />
-  </a>
-  <a href="https://www.linkedin.com/in/wai-yan-ko-ko-66a739284" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" width="36" />
-  </a>
-</p>
+| | |
+| :--- | :--- |
+| **Portfolio** | [waiyankoko.com](https://waiyankoko.com) |
+| **Email** | [zeru28112001@gmail.com](mailto:zeru28112001@gmail.com) |
+| **Phone** | [+95 9 681 652 929](tel:+959681652929) |
+| **GitHub** | [zeru28112001](https://github.com/zeru28112001) |
+| **LinkedIn** | [wai-yan-ko-ko-66a739284](https://www.linkedin.com/in/wai-yan-ko-ko-66a739284) |
 
 ### 🛠️ Technical Skills
 
-<p align="center"><strong>Frontend &amp; Backend</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,bootstrap,nodejs,nestjs,express,php,laravel" alt="Frontend and backend skills" />
-</p>
+| Area | Main Stack |
+| :--- | :--- |
+| **Backend** | Node.js, NestJS, Express.js, PHP, Laravel, REST API design |
+| **Frontend** | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap |
+| **Database** | MySQL, PostgreSQL, MongoDB, Prisma, Supabase |
+| **UI/UX Design** | Figma, responsive interfaces, component-based UI |
 
-<p align="center"><strong>Databases, Tools &amp; Mobile</strong></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,supabase,git,github,linux,docker,figma,postman,vscode,flutter" alt="Database, tooling and mobile skills" />
-</p>
 
 ### 💼 Work Experience
 
