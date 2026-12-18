@@ -25,22 +25,23 @@
 
 ### Connect with me
 
-| | |
-| :--- | :--- |
-| **Portfolio** | [waiyankoko.com](https://waiyankoko.com) |
-| **Email** | [zeru28112001@gmail.com](mailto:zeru28112001@gmail.com) |
-| **Phone** | [+95 9 681 652 929](tel:+959681652929) |
-| **GitHub** | [zeru28112001](https://github.com/zeru28112001) |
-| **LinkedIn** | [wai-yan-ko-ko-66a739284](https://www.linkedin.com/in/wai-yan-ko-ko-66a739284) |
+<p align="center">
+  <a href="https://waiyankoko.com"><img src="https://img.shields.io/badge/Website-waiyankoko.com-1f6feb?style=flat-square" alt="Website" /></a>
+  <a href="mailto:zeru28112001@gmail.com"><img src="https://img.shields.io/badge/Email-zeru28112001@gmail.com-d94924?style=flat-square" alt="Email" /></a>
+  <a href="tel:+959681652929"><img src="https://img.shields.io/badge/Phone-%2B95%209%20681%20652%20929-2ea44f?style=flat-square" alt="Phone" /></a>
+  <a href="https://github.com/zeru28112001"><img src="https://img.shields.io/badge/GitHub-zeru28112001-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/wai-yan-ko-ko-66a739284"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+</p>
 
-###  Technical Skills
+### Technical Skills
 
-| Area | Main Stack |
+| Backend | Frontend |
 | :--- | :--- |
-| **Backend** | Node.js, NestJS, Express.js, PHP, Laravel, REST API design |
-| **Frontend** | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap |
-| **Database** | MySQL, PostgreSQL, MongoDB, Prisma, Supabase |
-| **UI/UX Design** | Figma, responsive interfaces, component-based UI |
+| Node.js, NestJS, Express.js, PHP, Laravel, REST API design | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap |
+
+| Database | UI/UX Design |
+| :--- | :--- |
+| MySQL, PostgreSQL, MongoDB, Prisma, Supabase | Figma, responsive interfaces, component-based UI |
 
 
 ### Work Experience
